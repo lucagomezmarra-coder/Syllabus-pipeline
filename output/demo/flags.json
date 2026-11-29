@@ -1,0 +1,50 @@
+[
+ {
+  "severity": "high",
+  "course": "BUS 210",
+  "issue": "Last class day is in a different year",
+  "detail": "The syllabus gives the last day as 2026-04-29; the term is 2027.",
+  "id": "f01",
+  "assumption": "Treated as Apr 29, 2027."
+ },
+ {
+  "severity": "medium",
+  "course": "BUS 210",
+  "issue": "Weighted category has no items",
+  "detail": "\"Midterm Exam\" is 20% of the grade but no items were found.",
+  "id": "f02",
+  "assumption": "Added a stand-in midterm date (Mar 5)."
+ },
+ {
+  "severity": "medium",
+  "course": "BUS 210",
+  "issue": "The syllabus mentions a \"midterm\" but no item was found",
+  "detail": "It has no date or weight in the extracted schedule.",
+  "id": "f03",
+  "assumption": "Added a stand-in midterm date (Mar 5)."
+ },
+ {
+  "severity": "low",
+  "course": "BUS 210",
+  "issue": "1 week(s) have no work listed",
+  "detail": "week 5 (Feb 8)",
+  "id": "f04",
+  "assumption": "Week 5 is a guest speaker week. Nothing due."
+ },
+ {
+  "severity": "low",
+  "course": "BUS 210",
+  "issue": "8 items have no point value",
+  "detail": "Items are weighted equally inside their category.",
+  "id": "f05",
+  "assumption": "Every item in a category counts equally."
+ },
+ {
+  "severity": "low",
+  "course": "BUS 210",
+  "issue": "8 due dates come from a rule, not a stated date",
+  "detail": "The date was worked out from a week range and weekday instead of being printed next to the item.",
+  "id": "f06",
+  "assumption": "Friday rule applied to each week."
+ }
+]

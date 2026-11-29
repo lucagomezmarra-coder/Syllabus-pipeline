@@ -1,0 +1,110 @@
+[
+ {
+  "course": "BUS 210",
+  "group": "Problem Sets",
+  "title": "Problem Set 1",
+  "kind": "Item",
+  "due": "2027-01-15",
+  "points": 100,
+  "date_basis": "derived: syllabus rule",
+  "id": "bus-001",
+  "score": 92.0,
+  "status": "graded"
+ },
+ {
+  "course": "BUS 210",
+  "group": "Case Memos",
+  "title": "Case Memo 1",
+  "kind": "Item",
+  "due": "2027-01-22",
+  "points": 100,
+  "date_basis": "derived: syllabus rule",
+  "id": "bus-002",
+  "score": 95.0,
+  "status": "graded"
+ },
+ {
+  "course": "BUS 210",
+  "group": "Problem Sets",
+  "title": "Problem Set 2",
+  "kind": "Item",
+  "due": "2027-01-22",
+  "points": 100,
+  "date_basis": "derived: syllabus rule",
+  "id": "bus-003",
+  "score": 88.0,
+  "status": "graded"
+ },
+ {
+  "course": "BUS 210",
+  "group": "Problem Sets",
+  "title": "Problem Set 3",
+  "kind": "Item",
+  "due": "2027-01-29",
+  "points": 100,
+  "date_basis": "derived: syllabus rule",
+  "id": "bus-004",
+  "score": 90.0,
+  "status": "graded"
+ },
+ {
+  "course": "BUS 210",
+  "group": "Case Memos",
+  "title": "Case Memo 2",
+  "kind": "Item",
+  "due": "2027-02-05",
+  "points": 100,
+  "date_basis": "derived: syllabus rule",
+  "id": "bus-005",
+  "score": 85.0,
+  "status": "graded"
+ },
+ {
+  "course": "BUS 210",
+  "group": "Problem Sets",
+  "title": "Problem Set 4",
+  "kind": "Item",
+  "due": "2027-02-19",
+  "points": 100,
+  "date_basis": "derived: syllabus rule",
+  "id": "bus-006",
+  "score": null,
+  "status": "ungraded"
+ },
+ {
+  "course": "BUS 210",
+  "group": "Case Memos",
+  "title": "Case Memo 3",
+  "kind": "Item",
+  "due": "2027-02-26",
+  "points": 100,
+  "date_basis": "derived: syllabus rule",
+  "id": "bus-007",
+  "score": null,
+  "status": "upcoming"
+ },
+ {
+  "course": "BUS 210",
+  "group": "Final Project",
+  "title": "Final Project proposal",
+  "kind": "Item",
+  "due": "2027-03-05",
+  "points": 100,
+  "date_basis": "derived: syllabus rule",
+  "id": "bus-008",
+  "score": null,
+  "status": "upcoming"
+ },
+ {
+  "course": "BUS 210",
+  "group": "Midterm Exam",
+  "title": "Midterm Exam",
+  "kind": "Exam",
+  "due": "2027-03-05",
+  "points": 100,
+  "date_basis": "assumed: the syllabus gives no exam date; stand-in date",
+  "id": "bus-009",
+  "score": null,
+  "status": "upcoming"
+ }
+]

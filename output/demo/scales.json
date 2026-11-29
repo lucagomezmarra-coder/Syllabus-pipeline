@@ -1,0 +1,42 @@
+[
+ {
+  "course": "BUS 210",
+  "letter": "A",
+  "min": 93
+ },
+ {
+  "course": "BUS 210",
+  "letter": "A-",
+  "min": 90
+ },
+ {
+  "course": "BUS 210",
+  "letter": "B+",
+  "min": 87
+ },
+ {
+  "course": "BUS 210",
+  "letter": "B",
+  "min": 83
+ },
+ {
+  "course": "BUS 210",
+  "letter": "B-",
+  "min": 80
+ },
+ {
+  "course": "BUS 210",
+  "letter": "C",
+  "min": 70
+ },
+ {
+  "course": "BUS 210",
+  "letter": "D",
+  "min": 60
+ },
+ {
+  "course": "BUS 210",
+  "letter": "E",
+  "min": 0
+ }
+]

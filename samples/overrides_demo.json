@@ -1,0 +1,17 @@
+{
+  "BUS 210": {
+    "term": {"last_day": "2027-04-29"},
+    "default_points": 100,
+    "add_items": [
+      {"title": "Midterm Exam", "group": "Midterm Exam", "due": "2027-03-05", "kind": "Exam", "assumption": "the syllabus gives no exam date; stand-in date"}
+    ],
+    "resolutions": [
+      {"match": "different year", "text": "Treated as Apr 29, 2027."},
+      {"match": "Midterm Exam", "text": "Added a stand-in midterm date (Mar 5)."},
+      {"match": "midterm", "text": "Added a stand-in midterm date (Mar 5)."},
+      {"match": "no work listed", "text": "Week 5 is a guest speaker week. Nothing due."},
+      {"match": "no point value", "text": "Every item in a category counts equally."},
+      {"match": "come from a rule", "text": "Friday rule applied to each week."}
+    ]
+  }
+}

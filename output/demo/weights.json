@@ -1,0 +1,22 @@
+[
+ {
+  "course": "BUS 210",
+  "group": "Problem Sets",
+  "weight": 25
+ },
+ {
+  "course": "BUS 210",
+  "group": "Case Memos",
+  "weight": 25
+ },
+ {
+  "course": "BUS 210",
+  "group": "Midterm Exam",
+  "weight": 20
+ },
+ {
+  "course": "BUS 210",
+  "group": "Final Project",
+  "weight": 30
+ }
+]

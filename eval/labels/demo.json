@@ -1,0 +1,14 @@
+{
+  "_provenance": "Hand-written for the fictional demo syllabus in samples/demo.txt.",
+  "course": "BUS 210", "term_year": 2027,
+  "weights": {"Problem Sets": 25, "Case Memos": 25, "Midterm Exam": 20, "Final Project": 30},
+  "scale": {"A": 93, "A-": 90, "B+": 87, "B": 83, "B-": 80, "C": 70, "D": 60, "E": 0},
+  "term_as_printed": {"start": "2027-01-11", "last_day": "2026-04-29"},
+  "date_of_item": {"Problem Set 1": "2027-01-15", "Case Memo 2": "2027-02-05", "Final Project proposal": "2027-03-05"},
+  "problems": [
+    {"name": "Last class day is printed with last year's date", "match": "different year"},
+    {"name": "Midterm has a weight but no date", "match": "\"Midterm Exam\" is 20%"},
+    {"name": "Week 5 has no deliverables listed", "match": "no work listed"},
+    {"name": "Late-work policy contradicts itself", "match": "late-work"}
+  ]
+}

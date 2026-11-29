@@ -1,0 +1,191 @@
+{
+ "course": "BUS 210",
+ "title": "Introduction to Entrepreneurship",
+ "term": {
+  "start": {
+   "value": "2027-01-11",
+   "source": "Week 1 (January 11-17)"
+  },
+  "last_day": {
+   "value": "2026-04-29",
+   "source": "all work must be submitted by April 29, 2026"
+  }
+ },
+ "due_rule": {
+  "value": "Friday 17:00",
+  "source": "All deliverables are due on Friday at 5:00 PM unless stated otherwise."
+ },
+ "weights": [
+  {
+   "group": "Problem Sets",
+   "weight": 25,
+   "source": "Problem Sets (25%)"
+  },
+  {
+   "group": "Case Memos",
+   "weight": 25,
+   "source": "Case Memos (25%)"
+  },
+  {
+   "group": "Midterm Exam",
+   "weight": 20,
+   "source": "Midterm Exam (20%)"
+  },
+  {
+   "group": "Final Project",
+   "weight": 30,
+   "source": "Final Project (30%)"
+  }
+ ],
+ "scale": {
+  "source": "93 and above A 90-92.9 A- 87-89.9 B+ 83-86.9 B 80-82.9 B- 70-79.9 C 60-69.9 D Below 60 E",
+  "cutoffs": [
+   {
+    "letter": "A",
+    "min": 93
+   },
+   {
+    "letter": "A-",
+    "min": 90
+   },
+   {
+    "letter": "B+",
+    "min": 87
+   },
+   {
+    "letter": "B",
+    "min": 83
+   },
+   {
+    "letter": "B-",
+    "min": 80
+   },
+   {
+    "letter": "C",
+    "min": 70
+   },
+   {
+    "letter": "D",
+    "min": 60
+   },
+   {
+    "letter": "E",
+    "min": 0
+   }
+  ]
+ },
+ "items": [
+  {
+   "title": "Problem Set 1",
+   "group": "Problem Sets",
+   "due": {
+    "value": "2027-01-15",
+    "basis": "rule",
+    "source": "Week 1 (January 11-17): Lecture: What is a startup? Deliverable: Problem Set 1"
+   },
+   "points": {
+    "value": null,
+    "basis": "missing",
+    "source": null
+   }
+  },
+  {
+   "title": "Problem Set 2",
+   "group": "Problem Sets",
+   "due": {
+    "value": "2027-01-22",
+    "basis": "rule",
+    "source": "Week 2 (January 18-24): Lecture: Customer discovery. Deliverable: Problem Set 2, Case Memo 1"
+   },
+   "points": {
+    "value": null,
+    "basis": "missing",
+    "source": null
+   }
+  },
+  {
+   "title": "Case Memo 1",
+   "group": "Case Memos",
+   "due": {
+    "value": "2027-01-22",
+    "basis": "rule",
+    "source": "Week 2 (January 18-24): Lecture: Customer discovery. Deliverable: Problem Set 2, Case Memo 1"
+   },
+   "points": {
+    "value": null,
+    "basis": "missing",
+    "source": null
+   }
+  },
+  {
+   "title": "Problem Set 3",
+   "group": "Problem Sets",
+   "due": {
+    "value": "2027-01-29",
+    "basis": "rule",
+    "source": "Week 3 (January 25-31): Lecture: Business models. Deliverable: Problem Set 3"
+   },
+   "points": {
+    "value": null,
+    "basis": "missing",
+    "source": null
+   }
+  },
+  {
+   "title": "Case Memo 2",
+   "group": "Case Memos",
+   "due": {
+    "value": "2027-02-05",
+    "basis": "rule",
+    "source": "Week 4 (February 1-7): Lecture: Pricing. Deliverable: Case Memo 2"
+   },
+   "points": {
+    "value": null,
+    "basis": "missing",
+    "source": null
+   }
+  },
+  {
+   "title": "Problem Set 4",
+   "group": "Problem Sets",
+   "due": {
+    "value": "2027-02-19",
+    "basis": "rule",
+    "source": "Week 6 (February 15-21): Lecture: Funding. Deliverable: Problem Set 4"
+   },
+   "points": {
+    "value": null,
+    "basis": "missing",
+    "source": null
+   }
+  },
+  {
+   "title": "Case Memo 3",
+   "group": "Case Memos",
+   "due": {
+    "value": "2027-02-26",
+    "basis": "rule",
+    "source": "Week 7 (February 22-28): Lecture: Team and hiring. Deliverable: Case Memo 3"
+   },
+   "points": {
+    "value": null,
+    "basis": "missing",
+    "source": null
+   }
+  },
+  {
+   "title": "Final Project proposal",
+   "group": "Final Project",
+   "due": {
+    "value": "2027-03-05",
+    "basis": "rule",
+    "source": "Week 8 (March 1-7): Lecture: Pitching. Deliverable: Final Project proposal"
+   },
+   "points": {
+    "value": null,
+    "basis": "missing",
+    "source": null
+   }
+  }
+ ]
+}
